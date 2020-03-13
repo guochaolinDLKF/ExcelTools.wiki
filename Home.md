@@ -1,0 +1,4 @@
+ExcelTools是一个将Excel转成json和XML的工具，目前只添加了转换XML的功能
+点击.exe文件便可以打开面板
+使用WinForm制作UI界面
+在界面中选择要转换的路径和格式
